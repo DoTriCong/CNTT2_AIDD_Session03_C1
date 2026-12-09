@@ -1,0 +1,1 @@
+﻿Nếu Nam giao việc mà không hỏi, agent phải đoán vị trí đặt phần "Việc chưa giao" trong báo cáo, việc đã xong chưa có người có ghi vào phần này không, và mục đích chị Linh cần phần này. Chỗ sai khi đó thuộc nguồn điều trong đầu chị Linh hoặc điều đã nói trong buổi họp mà không được ghi lại trong code.
